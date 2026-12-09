@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "物联网智慧网关客户端"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "物联网智慧网关"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "物联网智慧网关"
+    }
+  ]
+}
